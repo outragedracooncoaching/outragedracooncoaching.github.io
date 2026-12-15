@@ -55,3 +55,14 @@ for p in PAGES:
     shoot(html, root/f"assets/images/og/{p['slug']}.png", "1200,630")
 
 shoot(BANNER, root/"linkedin/linkedin-banner.png", "1584,396")
+
+# LinkedIn company page cover: laid out 2100x350, rendered at 2x = 4200x700 (6:1)
+def shoot2x(html, out, size):
+    f = root/"_og/out-company.html"
+    f.write_text(html)
+    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+        "--force-device-scale-factor=2", f"--window-size={size}", "--virtual-time-budget=8000",
+        f"--screenshot={out}", f"file://{f}"], check=True, capture_output=True)
+    f.unlink()
+    print(out)
+shoot2x((root/"_og/banner-company.html").read_text().replace("ROOT", str(root)), root/"linkedin/linkedin-company-banner.png", "2100,350")
