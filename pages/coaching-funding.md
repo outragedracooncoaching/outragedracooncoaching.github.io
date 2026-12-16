@@ -95,7 +95,7 @@ description: "Get your employer's L&D budget or Access to Work to pay for coachi
   <div class="fund-steps">
     <div class="fund-step">
       <h3 class="fund-step__label"><span aria-hidden="true">01</span> Who it's for</h3>
-      <p>You don't need a formal diagnosis to apply. If you have a physical or mental health condition, a neurodivergent profile (ADHD, autism, dyslexia, dyspraxia), or a disability that makes work harder, you may be eligible. The scheme is broader than most people realise, so it's worth checking even if you're not sure.</p>
+      <p>You don't need a formal diagnosis to apply. If you have a physical or mental health condition, a neurodivergent profile (autism, dyslexia, dyspraxia, for example), or a disability that makes work harder, you may be eligible. The scheme is broader than most people realise, so it's worth checking even if you're not sure.</p>
     </div>
     <div class="fund-step">
       <h3 class="fund-step__label"><span aria-hidden="true">02</span> How it works</h3>

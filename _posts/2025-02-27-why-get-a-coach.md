@@ -58,7 +58,7 @@ Coaching can support you with things like:
 
 Coaching is not therapy. It can be emotionally useful, but it is not mental health treatment.
 
-Coaching is not diagnosis. A coach cannot tell you whether you are autistic, ADHD, traumatised, depressed, anxious or anything else that belongs with an appropriate medical or clinical professional. They can help you explore what you are noticing, what support might help, and what questions you may want to take elsewhere.
+Coaching is not diagnosis. A coach cannot tell you whether you are autistic, traumatised, depressed, anxious or anything else that belongs with an appropriate medical or clinical professional. They can help you explore what you are noticing, what support might help, and what questions you may want to take elsewhere.
 
 Coaching is not someone simply telling you what to do. If you want direct advice from someone with experience in your field, you may be looking for mentoring, consulting, training or a blend.
 
