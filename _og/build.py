@@ -66,3 +66,8 @@ def shoot2x(html, out, size):
     f.unlink()
     print(out)
 shoot2x((root/"_og/banner-company.html").read_text().replace("ROOT", str(root)), root/"linkedin/linkedin-company-banner.png", "2100,350")
+# 1512x256 copy: scale to 256 high, then trim the sides
+small = root/"linkedin/linkedin-company-banner-1512.png"
+subprocess.run(["sips", "--resampleHeight", "256", str(root/"linkedin/linkedin-company-banner.png"), "--out", str(small)], check=True, capture_output=True)
+subprocess.run(["sips", "--cropToHeightWidth", "256", "1512", str(small)], check=True, capture_output=True)
+print(small)
