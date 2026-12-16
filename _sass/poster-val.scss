@@ -19,10 +19,10 @@ $val-col: min(calc(100% - (2 * #{$gutter})), #{$wide});
 }
 
 // story: italic hook on the left, the paragraphs on the right
-.hero--val { padding-bottom: 2.5rem; }
+.hero--val { padding-bottom: 0; }
 
 .val-story {
-  margin-top: 0;
+  margin-top: 6rem;
 
   // the story gets the room; the hook is a lead-in, not the main event
   @include respond-to('medium') {
@@ -78,8 +78,11 @@ $val-col: min(calc(100% - (2 * #{$gutter})), #{$wide});
 
 // the kind of coach I am
 .val-coach {
-  padding-top: 1rem;
-
+  // phones stack the photo last, so the burst needs clearance
+  .mega--right {
+    margin-top: 3.5rem;
+    @include respond-to('medium') { margin-top: 1.5rem; }
+  }
   .mega--right .cond mark { font-family: inherit; }
 
   &__quote {
@@ -152,7 +155,14 @@ $val-col: min(calc(100% - (2 * #{$gutter})), #{$wide});
     em { color: $magenta; font-weight: 400; }
   }
 
-  &__close strong { color: $magenta; }
+  // two small hits in the body copy; the sign-off stays in text colour
+  &__hi { color: $magenta; }
+  &__line {
+    text-decoration: underline;
+    text-decoration-color: $magenta;
+    text-decoration-thickness: 0.14em;
+    text-underline-offset: 0.2em;
+  }
 
   & &__pop {
     margin: -0.3rem 0 1.4rem;
