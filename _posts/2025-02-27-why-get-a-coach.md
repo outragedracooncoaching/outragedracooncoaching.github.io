@@ -32,7 +32,7 @@ Coaching is usually:
 
 You bring the messy work/life/career knot. The coach helps you stop yanking at it randomly and start seeing the threads.
 
-That might mean working through a difficult stakeholder relationship, a new management role, wondering if you might be neurodivergent and what that means, a confidence wobble, promotion, conflict, communication, career direction, or the horrible creeping feeling of "is it me, or is this place absolutely ridiculous?"
+That might mean working through a difficult stakeholder relationship, a new management role, a confidence wobble, promotion, conflict, communication, career direction, or the horrible creeping feeling of "is it me, or is this place absolutely ridiculous?"
 
 ## How Can a Coach Help?
 
@@ -99,7 +99,6 @@ You might benefit from coaching if:
 * You are newly responsible for people and do not want to wing it with other people's careers.
 * You are technically capable but struggling with the people, politics or power bits of work.
 * You keep being told you are doing well, but you feel exhausted, invisible or weirdly unsafe.
-* You are wondering whether you might be neurodivergent and want help making sense of your patterns.
 * You are done being the highest performer and the most overlooked.
 * You are facing a decision and cannot hear yourself think over everyone else's expectations.
 * You want support from someone outside your company who does not have a stake in the politics.
