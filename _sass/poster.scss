@@ -118,9 +118,9 @@ body.poster-home {
     position: relative;
     z-index: 2;
     max-width: 22ch;
-    margin: 2.2rem 0 0 0;
+    margin: 2.2rem 0 1rem 0;
 
-    @include respond-to('medium') { margin-left: 8%; }
+    @include respond-to('medium') { margin-left: 8%; margin-bottom: 0; }
     font: italic 400 clamp(1.6rem, 3.4vw, 2.6rem)/1.08 $font-display;
     letter-spacing: -0.035em;
     transform: rotate(-1.5deg);

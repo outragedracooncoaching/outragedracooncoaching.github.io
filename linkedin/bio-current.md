@@ -1,39 +1,35 @@
-# LinkedIn bio: current (as pasted 2026-11-19)
+No-bullsht coaching and training for engineering managers and folks in tech who give a sh*t.
 
-I was about 7 years into my career when I noticed most managers sucked 🫠.
 
-I'd spent years in hands-on engineering across pretty much every language, sector, and company size going.
-Often the only person in the room who looked like me.
-🌈 Never mind the neurodivergent, queer and disabled version of me.
 
-I loved the work, but I felt every bit of the missing mentorship, the lack of support, the constant wondering if I belonged.
+I'm Val. A seasoned tech exec, ILM Level 5 qualified coach and most importantly Chief Racoon Officer 🦝.
 
-And I saw a similar effect on the other underrepresented folks around me.
-
-💡Turns out I wasn't imagining it.
-😭 82% of UK managers are thrown into their roles without formal training.
-😱 One in three employees quits because of poor management.
-
-Not because managers try to be terrible.
-Because nobody told them what was expected of them.
-Or what great looked like.
-
-So I decided to do something about it.
-
-I've been running fun, inclusive, high-performing engineering teams of 150+ from Series A to Series G, across more sectors and tech stacks than I've read romantasy books.
+I've spent nearly two decades in tech building fun, inclusive, high-performing engineering organisations of up to 150 people, from Series A to Series G, across more sectors and tech stacks than I've read romantasy books.
 
 And I read a lot.
 
-I hold an ILM Level 5 coaching qualification and have coached hundreds of people. I help folks in tech of all kinds. Women, neurodivergent and queer folks are very welcome.
 
-I created the course I wish I'd had when I first had that "holy sh*t I'm a manager" moment.
 
-Call me 🤙
+These days, I give people in tech dedicated space to think. Whether you're developing your leadership style, wrestling with a professional challenge, exploring what's next or simply wanting to get bloody good at what you do, let's get curious together.
 
-Links to all the things! 🚀
-🤗 Coaching -> 👉 https://www.outragedracooncoaching.com/
-⛳️ Course -> 👉 https://www.outragedracooncoaching.com/hsiam/
-🕺🏻Engineering Manager Slack Community Sign Up -> https://forms.gle/6JkVo4ta6wofupdcA
 
-🎲 Solo play games -> https://outragedracoongames.itch.io/
-🎨 Hand drawn art - > https://cara.app/outragedpinkracoon/all
+
+Expect genuine kindness, challenging questions, real-world experience, a splash of autistic directness and absolutely no corporate bullsh*t.
+
+
+
+I've coaching all sorts of people, from new managers and career changers to business founders, and created the management course I wish I'd had when I felt out of my depth on day one: "Holy Sh*t, I'm a Manager!"
+
+As someone who's neurodivergent, queer and disabled, I've often been the only person in the room who looked like me, so I get it.
+
+
+
+I've seen some sh*t, I tell you.
+
+Bring your curiosity. I'll bring mine. Let's see where it takes us.
+
+
+
+🤙 https://outragedracooncoaching.com/
+
+Outside of tech, I'm an artist (with my actual meat hands), solo play game designer and maker of miserable little hand-drawn creatures. My other adventures live at https://outragedpinkracoon.com

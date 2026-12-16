@@ -1,4 +1,4 @@
-No-bullshit coaching and training for people in tech who give a shit.
+No-bullshit coaching and training for engineering managers and folks in tech who give a shit.
 
 I'm Val. A seasoned tech exec, ILM Level 5 qualified coach, neurodivergent, queer, disabled and most importantly Chief Racoon Officer 🦝. 
 
