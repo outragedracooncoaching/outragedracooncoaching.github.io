@@ -24,7 +24,7 @@ I've been running fun, inclusive, high-performing engineering teams of 150+ from
 
 And I read a lot.
 
-I hold an ILM Level 5 coaching qualification and have coached hundreds of people. I help everyone, with a speciality in helping women, neurodivergent and queer folks in tech.
+I hold an ILM Level 5 coaching qualification and have coached hundreds of people. I help folks in tech of all kinds. Women, neurodivergent and queer folks are very welcome.
 
 I created the course I wish I'd had when I first had that "holy sh*t I'm a manager" moment.
 
