@@ -1,4 +1,4 @@
-No-bullsht coaching and training for engineering managers and folks in tech who give a sh*t.
+No-bullsh*t coaching and training for engineering managers and folks in tech who give a sh*t.
 
 
 
@@ -18,7 +18,7 @@ Expect genuine kindness, challenging questions, real-world experience, a splash 
 
 
 
-I've coaching all sorts of people, from new managers and career changers to business founders, and created the management course I wish I'd had when I felt out of my depth on day one: "Holy Sh*t, I'm a Manager!"
+I've coached all sorts of people, from new managers to career changers, and created the management course I wish I'd had when I felt out of my depth on day one: "Holy Sh*t, I'm a Manager!"
 
 As someone who's neurodivergent, queer and disabled, I've often been the only person in the room who looked like me, so I get it.
 
