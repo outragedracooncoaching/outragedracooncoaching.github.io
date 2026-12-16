@@ -564,111 +564,7 @@ body.poster-info .info-text h2 { border-top: 3px solid $text; }
   &:active { transform: rotate(-2deg) translate(6px, 6px); box-shadow: none; }
 }
 
-// ─── ROUTE 02: ACCESS TO WORK ───────────────────────────────────────────────
-.fund-atw__head {
-  display: grid;
-  column-gap: clamp(3rem, 5vw, 5rem);
-
-  @include respond-to('large') {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    grid-template-areas: "num num" "title title" "lead grant";
-    align-items: end;
-
-    .fund-card__num { grid-area: num; }
-    .fund-atw__title { grid-area: title; }
-    .fund-atw__lead { grid-area: lead; }
-    .fund-atw__grant { grid-area: grant; }
-  }
-
-  .fund-card__num { transform: rotate(-4deg); transform-origin: left; }
-}
-
-.poster .fund-atw__title {
-  margin: 0.4rem 0 2rem;
-  font-size: clamp(3.4rem, 10vw, 8.4rem);
-}
-
-.fund-atw__lead { margin: 0; max-width: 54ch; font-size: 1.2rem; line-height: 1.65; }
-
-.fund-atw__grant {
-  margin: 2.5rem 0 0;
-  font: italic 400 clamp(1.4rem, 2.2vw, 1.75rem)/1.3 $font-display !important;
-  letter-spacing: -0.02em;
-
-  @include respond-to('large') { margin: 0; }
-
-  span { display: block; }
-
-  strong {
-    display: block;
-    margin: 0.05em 0 0.12em;
-    @include info-caps;
-    font-size: clamp(3.2rem, 6.5vw, 5.6rem);
-    line-height: 0.85;
-    letter-spacing: -0.01em;
-    color: $magenta;
-  }
-}
-
-.fund-steps {
-  display: grid;
-  gap: 2.4rem;
-  margin-top: 4.5rem;
-
-  @include respond-to('large') { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.6rem; }
-}
-
-.fund-step {
-  padding-top: 1rem;
-  border-top: 3px solid $text;
-
-  &__label {
-    margin: 0 0 0.9rem;
-    @include info-caps;
-    font-size: clamp(1.7rem, 2.4vw, 2.1rem);
-    line-height: 0.95;
-    letter-spacing: 0;
-    color: $text;
-    span { font: 700 0.85rem/1 $mono; color: $magenta; vertical-align: 0.35em; margin-right: 0.3rem; }
-  }
-
-  p { margin: 0 0 1rem; font-size: 1.08rem; line-height: 1.65; }
-  a {
-    color: $text;
-    text-decoration-color: $magenta;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.18em;
-    &:hover, &:focus-visible { color: $magenta; }
-  }
-}
-
-// the one loud thing in this section: a pink slip, cream shadow
-.fund-help {
-  max-width: 40rem;
-  margin: 3.5rem 0 0 auto;
-  padding: 1.5rem 1.8rem 1.6rem;
-  background: $magenta;
-  color: $paper;
-  box-shadow: 10px 10px 0 $text;
-  transform: rotate(1.5deg);
-
-  @include respond-to('medium') { margin-right: 4%; }
-
-  p { margin: 0; font: italic 500 clamp(1.25rem, 2vw, 1.5rem)/1.4 $font-display !important; letter-spacing: -0.02em; }
-
-  a {
-    color: $paper;
-    font-weight: 700;
-    text-decoration: underline;
-    text-decoration-color: $paper;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.16em;
-    &:hover, &:focus-visible { color: $paper; text-decoration-thickness: 4px; }
-    &:focus-visible { outline-color: $paper; }
-  }
-}
-
-// ─── ROUTE 03: SELF-FUNDING (pull-quote with a pink rule) ───────────────────
+// ─── ROUTE 02: SELF-FUNDING (pull-quote with a pink rule) ───────────────────
 .fund-self {
   margin-top: 7rem;
 
@@ -739,8 +635,6 @@ body.poster-info .info-text h2 { border-top: 3px solid $text; }
   .fund-card--box { padding: 2.4rem 1.3rem 1.2rem; }
   .fund-script { padding: 1.3rem 1.2rem 1.4rem 1.9rem; }
   .fund-email__paper { padding: 1.2rem 1.1rem 1rem; }
-  .poster .fund-atw__title { font-size: 17vw; }
-  .fund-help { margin-right: 0.6rem; }
 }
 
 // contents below the sticky-sidebar width: one compact slash-separated run,

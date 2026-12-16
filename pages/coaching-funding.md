@@ -4,9 +4,9 @@ body_class: poster-home poster-info poster-funding
 show_cta: false
 subtitle: false
 permalink: /coaching/funding/
-title: "How to fund coaching: employer L&D and Access to Work"
+title: "How to fund coaching: employer L&D or self-funding"
 display_title: How to fund coaching
-description: "Get your employer's L&D budget or Access to Work to pay for coaching. Scripts and steps from a VP Engineering and ILM-certified coach."
+description: "Get your employer's L&D budget to pay for coaching. Scripts and steps from a VP Engineering and ILM-certified coach."
 ---
 
 <div class="poster info">
@@ -15,11 +15,10 @@ description: "Get your employer's L&D budget or Access to Work to pay for coachi
   <h1 id="fund-title" class="fund-hero__kicker">{{ page.display_title }}</h1>
   <p class="fund-hero__line">There's a good chance <mark>someone else</mark> should be paying for this.</p>
   <div class="fund-hero__side">
-  <p class="fund-hero__lead">Two routes: your employer's learning and development budget, or Access to Work if you're a disabled person or have a health condition that affects your work. Both are legitimate, both are used regularly, and neither requires you to justify yourself at length.</p>
-  <ul class="fund-jump" aria-label="Funding routes on this page">
+  <p class="fund-hero__lead">Start with your employer's learning and development budget. It's legitimate, it's used regularly, and you don't need to justify yourself at length.</p>
+  <ul class="fund-jump" aria-label="Funding options on this page">
     <li><a href="#employer-ld-budget"><span aria-hidden="true">01</span> Your employer's L&amp;D budget</a></li>
-    <li><a href="#access-to-work"><span aria-hidden="true">02</span> Access to Work</a></li>
-    <li><a href="#self-funding"><span aria-hidden="true">03</span> Self-funding</a></li>
+    <li><a href="#self-funding"><span aria-hidden="true">02</span> Self-funding</a></li>
   </ul>
   </div>
 </section>
@@ -84,37 +83,8 @@ description: "Get your employer's L&D budget or Access to Work to pay for coachi
   </div>
 </section>
 
-<section class="fund-route fund-route--atw" aria-labelledby="access-to-work">
-  <div class="fund-atw__head">
-    <p class="fund-card__num" aria-hidden="true">02</p>
-    <h2 id="access-to-work" class="mega mega--mix fund-atw__title"><span class="cond">Access to Work</span></h2>
-    <p class="fund-atw__lead">Access to Work is a UK government grant scheme that funds support for disabled people and people with health conditions, including mental health conditions and neurodivergent profiles, that affect their work. It covers coaching where the coaching directly supports your ability to do your job.</p>
-    <p class="fund-atw__grant">The maximum grant is <strong>£66,000 per year.</strong> <span>It does not need to be repaid.</span></p>
-  </div>
-
-  <div class="fund-steps">
-    <div class="fund-step">
-      <h3 class="fund-step__label"><span aria-hidden="true">01</span> Who it's for</h3>
-      <p>You don't need a formal diagnosis to apply. If you have a physical or mental health condition, a neurodivergent profile (autism, dyslexia, dyspraxia, for example), or a disability that makes work harder, you may be eligible. The scheme is broader than most people realise, so it's worth checking even if you're not sure.</p>
-    </div>
-    <div class="fund-step">
-      <h3 class="fund-step__label"><span aria-hidden="true">02</span> How it works</h3>
-      <p>You apply directly to Access to Work, explaining how your condition affects your work and what support would help. If approved, they fund some or all of the cost. You don't need your employer's approval to apply, though your employer is involved in the process.</p>
-      <p>You can name me directly in your application. There's no approved provider list. I'll provide whatever documentation the application needs.</p>
-    </div>
-    <div class="fund-step">
-      <h3 class="fund-step__label"><span aria-hidden="true">03</span> Where to apply</h3>
-      <p>Applications go through <a href="https://www.gov.uk/access-to-work" target="_blank" rel="noopener noreferrer">GOV.UK Access to Work<span class="sr-only"> (opens in new tab)</span></a>. The application asks about your condition, your job, and what support you need. Coaching for work-related challenges is a legitimate use of the scheme.</p>
-    </div>
-  </div>
-
-  <div class="fund-help">
-    <p>If you're going through an Access to Work application and want to talk through what to include, <a href="/contact-form/?from=funding-atw">get in touch</a>. I can help you articulate how coaching supports your work specifically.</p>
-  </div>
-</section>
-
 <section class="fund-self" aria-labelledby="self-funding">
-  <p class="fund-card__num" aria-hidden="true">03</p>
+  <p class="fund-card__num" aria-hidden="true">02</p>
   <h2 id="self-funding" class="fund-self__title">Self-funding</h2>
   <p>If neither route works for you and you're paying out of pocket, especially if you're under-represented in tech, <a href="/contact-form/?from=funding-self">get in touch</a>. We can usually find a way to make it work. <em>I'd rather have the conversation than have someone rule themselves out before asking.</em></p>
 </section>
