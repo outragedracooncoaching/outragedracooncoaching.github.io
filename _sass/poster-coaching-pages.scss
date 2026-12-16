@@ -610,7 +610,7 @@ body.poster-coaching-page {
   }
 }
 
-// ─── PRICING: three tickets, then who pays ──────────────────────────────────
+// ─── PRICING: two tickets, then who pays ──────────────────────────────────
 .cp-pricing {
   margin-top: 4rem;
   scroll-margin-top: 1.5rem;
@@ -679,8 +679,8 @@ body.poster-coaching-page {
   margin-top: 4rem;
 
   @media (min-width: 1100px) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.6rem;
+    grid-template-columns: repeat(2, minmax(0, 34rem));
+    gap: 4rem;
     align-items: start;
   }
 }
@@ -783,7 +783,6 @@ body.poster-coaching-page {
   }
 
   &--campaign { transform: rotate(1deg); }
-  &--advisory { transform: rotate(-0.8deg); }
 
   @media (max-width: 1099px) {
     &--campaign { margin-left: auto; }
