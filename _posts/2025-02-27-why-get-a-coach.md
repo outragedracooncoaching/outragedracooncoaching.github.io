@@ -1,7 +1,7 @@
 ---
 title: What is Coaching? A No-Bullshit Guide for Folks in Tech
 display_title: What's A Coach Anyway?
-description: What coaching actually is, what it is not, and why you might want a coach when work has become a bit too much to untangle alone.
+description: What coaching actually is, what it is not, and why you might want a thinking partner for your work and career.
 layout: post
 categories: [coaching]
 ---
@@ -32,7 +32,7 @@ Coaching is usually:
 
 You bring the messy work/life/career knot. The coach helps you stop yanking at it randomly and start seeing the threads.
 
-That might mean working through a difficult stakeholder relationship, a new management role, wondering if you might be neurodivergent and what that means, a confidence wobble, burnout, promotion, conflict, communication, career direction, or the horrible creeping feeling of "is it me, or is this place absolutely ridiculous?"
+That might mean working through a difficult stakeholder relationship, a new management role, wondering if you might be neurodivergent and what that means, a confidence wobble, promotion, conflict, communication, career direction, or the horrible creeping feeling of "is it me, or is this place absolutely ridiculous?"
 
 ## How Can a Coach Help?
 
@@ -145,7 +145,7 @@ Look for someone who:
 * Makes you feel respected, not sold to.
 * Has a style you can actually work with.
 
-And yes, vibe matters. You are allowed to pick someone who gets you. If you are queer, neurodivergent, disabled, a woman in tech, a new manager, burned out, furious, confused, ambitious, tired or all of the above, it is reasonable to want someone who does not need a 40-minute preamble before they understand the shape of the room.
+And yes, vibe matters. You are allowed to pick someone who gets you. If you are queer, neurodivergent, disabled, a woman in tech, a new manager, furious, confused, ambitious, tired or all of the above, it is reasonable to want someone who does not need a 40-minute preamble before they understand the shape of the room.
 
 ## So, why get a coach?
 
