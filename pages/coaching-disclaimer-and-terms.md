@@ -76,7 +76,7 @@ Additional sessions may be agreed after completion of the initial arrangement. T
 Clients who have concerns about any part of this agreement should raise them with the Coach before the first session. Booking a session, or paying an invoice for any session, constitutes acceptance of these terms and conditions.
 
 ### The Sort-It Sequence and the follow-up rate
-The Sort-It Sequence is three sessions: the first at £350, and the second and third at a follow-up rate of £225 each (£800 in total). The follow-up rate applies to the Client's second and third sessions held within 3 months of the first session. It applies whether the Client booked three sessions from the start or decided to continue after a single session. Sessions held after the 3-month period, or beyond the third session, are charged at the single-session rate, unless the Coach agrees otherwise in writing.
+The Sort-It Sequence is three sessions: the first at £350, and the second and third at a follow-up rate of £225 each (£800 in total). The follow-up rate applies to the Client's second and third sessions where each is held within one month of the Client's previous session. If the Coach reschedules a session, this window is extended accordingly. It applies whether the Client booked three sessions from the start or decided to continue after a single session. Sessions held outside this window, or beyond the third session, are charged at the single-session rate, unless the Coach agrees otherwise in writing.
 
 Each session is invoiced separately after it takes place. No session is paid for in advance, and the Client may stop at any point, paying only for sessions already delivered.
 
