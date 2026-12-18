@@ -6,11 +6,8 @@ I'm Val. Seasoned tech exec, ILM Level 5 qualified coach and, most importantly, 
 
 
 
-I've spent nearly two decades in tech building fun, inclusive, high-performing engineering organisations of up to 150 people, from Series A to Series G, across more sectors and tech stacks than I've read romantasy books.
-
+I've spent nearly two decades in tech building fun, inclusive, high-performing engineering organisations from Series A to Series G, across more sectors and tech stacks than I've read romantasy books.
 And I read a lot.
-
-
 
 I've seen some sh*t, I tell you.
 
@@ -20,7 +17,7 @@ It's often not the code. It's the people. I coach engineering managers and folks
 
 ❤️ making it work with a manager who seems to be reading from a different rulebook
 
-👏 resolving a never-ending merge conflict with a peer
+👏 resolving a never-ending merge conflict with a peer  
 
 🏆 going for promotion and finding out what's actually in the way
 
