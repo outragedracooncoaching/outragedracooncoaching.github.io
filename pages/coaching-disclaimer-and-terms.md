@@ -225,7 +225,7 @@ Nothing in this agreement limits any liability that cannot lawfully be limited, 
 
 ### Governing law
 
-This agreement is governed by the law of Scotland, and the Scottish courts have exclusive jurisdiction over any dispute, proceeding, or legal claim relating to the services provided or this contract, regardless of the Client’s physical location or country of residence.
+This agreement is governed by the law of Scotland, and the Scottish courts have jurisdiction over any dispute, proceeding, or legal claim relating to the services provided or this contract. If the Client is a consumer living elsewhere in the UK, they may also bring proceedings in the courts where they live. Otherwise, and to the extent the law allows, the Scottish courts have exclusive jurisdiction, regardless of the Client's location or country of residence.
 
 This document constitutes the entire agreement between the parties and supersedes all prior written or oral representations regarding its subject matter.
 
