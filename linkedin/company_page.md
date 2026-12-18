@@ -1,6 +1,6 @@
 No-bullsh*t coaching, because there's no undo button for humans.
 
-It's often not the code. It's the people. Outraged Racoon Coaching® helps engineering managers and folks in tech get the human bit right: leading a team, making it work with managers and peers, going for promotion, and talking about your work as well as you do it.
+It's often not the code. It's the people. Outraged Racoon Coaching® helps engineering managers and folks in tech get the human bit right: the manager who seems to be reading from a different rulebook, the never-ending merge conflict with a peer, the promotion you can almost touch, and being brilliant at the work but rubbish at talking about it.
 
 Founded by Valerie Dryden, a VP Engineering and ILM Level 5 Executive Coach with nearly two decades in tech. Val is neurodivergent, queer and disabled, and brings real-world experience, kindness and directness to coaching and professional development.
 
