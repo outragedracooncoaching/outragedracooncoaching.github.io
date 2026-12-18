@@ -86,7 +86,7 @@ description: "Get your employer's L&D budget to pay for coaching. Scripts and st
 <section class="fund-self" aria-labelledby="self-funding">
   <p class="fund-card__num" aria-hidden="true">02</p>
   <h2 id="self-funding" class="fund-self__title">Self-funding</h2>
-  <p>If neither route works for you and you're paying out of pocket, especially if you're under-represented in tech, <a href="/contact-form/?from=funding-self">get in touch</a>. We can usually find a way to make it work. <em>I'd rather have the conversation than have someone rule themselves out before asking.</em></p>
+  <p>If neither route works for you and you're paying out of pocket, <a href="/contact-form/?from=funding-self">get in touch</a> and we'll talk about what's possible. <em>I'd rather have the conversation than have someone rule themselves out before asking.</em></p>
 </section>
 
 <section class="fund-final" aria-label="Get in touch">
