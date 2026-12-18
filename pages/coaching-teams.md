@@ -5,7 +5,7 @@ title: Team and organisation coaching for engineering teams
 display_title: Coaching for teams and organisations
 title_sub: Bad managers are expensive, good ones aren't accidental.
 published: false
-description: Team coaching for engineering managers from an ILM-certified executive coach and CTO/VP Engineering. No-bullshit support for new managers.
+description: Team coaching for engineering managers from an ILM-certified executive coach and VP Engineering. No-bullshit support for new managers.
 ---
 
 <p class="page-intro"><strong>Your engineers just became managers. They're good at the technical stuff. That's not the problem.</strong></p>
@@ -22,7 +22,7 @@ description: Team coaching for engineering managers from an ILM-certified execut
 
 <p>Bad management is expensive. Turnover, disengagement, missed deadlines, people leaving because their manager made them miserable. That cost lands on you. A good coaching investment at the point of promotion is the cheapest insurance available.</p>
 
-<p>I've spent six years coaching founders, CTOs, and engineering leaders through this. I know what this transition looks like, I know where it goes wrong, and I get to the actual problems fast.</p>
+<p>I've spent six years coaching engineering managers and leaders through this. I know what this transition looks like, I know where it goes wrong, and I get to the actual problems fast.</p>
 
 <div class="callout callout--teal">I also created <a href="https://www.holyshitimamanager.com/course/engineering-manager-first-aid" target="_blank" rel="noopener noreferrer">Holy Shit I'm a Manager™<span class="sr-only"> (opens in new tab)</span></a>, a first-aid course built specifically for new engineering managers. Coaching and the course work well together: the course gives them the foundations, coaching handles the live mess.</div>
 

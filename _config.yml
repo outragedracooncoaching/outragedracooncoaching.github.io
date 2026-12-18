@@ -1,6 +1,6 @@
 url: "https://www.outragedracooncoaching.com" # the base hostname & protocol for your site, e.g. http://example.com
 title: "Outraged Racoon Coaching" # the name of your site, e.g. ACME Corp.
-description: "Valerie Dryden — VP Engineering and ILM certified Executive Coach based in Scotland, working remotely worldwide. No-bullshit coaching and training for engineering managers and folks in tech who give a shit."
+description: "No-bullshit coaching for engineering managers and folks in tech, because there's no undo button for humans. From Val Dryden, VP Engineering and ILM certified coach. Remote, worldwide."
 author: "Valerie Dryden"
 locale: 'en_GB'
 permalink: /:year/:month/:day/:title.html
