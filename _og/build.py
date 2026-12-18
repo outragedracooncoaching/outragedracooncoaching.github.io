@@ -42,7 +42,7 @@ PAGES = [
   dict(slug="default", kicker="Outraged Racoon Coaching", l1="Outraged", l2="Racoon", sub="No-bullshit coaching, because there's no undo button for humans.", img="scream", foot="Val Dryden · VP Engineering · ILM executive coach"),
   dict(slug="home", kicker="1:1 coaching", l1="No-bullshit", l2="coaching", sub="because there's no undo button for humans.", img="scream", foot="Val Dryden · VP Engineering · ILM executive coach"),
   dict(slug="engineering-managers", kicker="Coaching · engineering managers", l1="Congratulations.", size="92", l2="Also: holy shit.", sub="You're the one making the calls now. Let's make them good ones.", img="hsiam", foot="Val Dryden · VP Engineering · ILM executive coach"),
-  dict(slug="folks-in-tech", kicker="Coaching · folks in tech", l1="Coaching for", l2="folks in tech", sub="More power, more credit, less bullshit.", img="scream", foot="Val Dryden · VP Engineering · ILM executive coach"),
+  dict(slug="folks-in-tech", kicker="Coaching · folks in tech", l1="Coaching for", l2="folks in tech", sub="who've outgrown their character sheet.", img="scream", foot="Val Dryden · VP Engineering · ILM executive coach"),
   dict(slug="course", kicker="Online course · engineering management first aid", l1="Holy shit,", l2="I'm a Manager!", sub="Nobody prepares you for this job. <span class=\"pk\">So I wrote the manual.</span>", img="hsiam", foot="★★★★★ Every review · 100+ managers · 52+ lessons · £400"),
 ]
 TPL = (root/"_og/template.html").read_text()
