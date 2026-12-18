@@ -30,7 +30,7 @@ sitemap: false
 The coaching disclaimer and terms and conditions outlined below define the relationship between Coach and Client and underpin any services delivered by Valerie Dryden trading as Outraged Racoon Coaching®. Please make sure you read the following carefully and if you have any questions or queries then please send them by email to [outragedracooncoaching@gmail.com](mailto:outragedracooncoaching@gmail.com).
 
 <!-- Bump this date only on MATERIAL changes to the terms, not typo fixes or unrelated edits. It is what "applies from the date of publication" in the Variation clause refers to. -->
-*Last updated: 16 December 2026*
+*Last updated: 18 December 2026*
 {:.info-updated}
 
 Booking a session, or paying any invoice issued by the Coach, constitutes the Client's acceptance of these terms and conditions in full, including the disclaimer below.
@@ -41,7 +41,7 @@ The Client understands that they are solely responsible for their own physical, 
 
 The Client acknowledges that coaching is not a substitute for counselling, psychotherapy, psychoanalysis, mental health care, substance abuse treatment, or medical advice, and that the Coach is not acting as a medical professional or mental health counsellor. Coaching does not diagnose, treat, prevent, or cure any mental disorder or medical condition. The Coach does not provide diagnostic assessments, specialist neurodivergence coaching or executive functioning coaching. For legal purposes, the Client understands that coaching is an unregulated industry and that the Coach and their business are not "licensed" by any UK body.
 
-The Client understands that coaching is a process designed to support them in achieving the goals they set with the Coach, but that results are not guaranteed. Where the work involves career or business matters, the Client understands that no promises are made regarding specific outcomes, including (but not limited to) increased clientele, profitability, or business success.
+The Client understands that coaching is a process designed to support them in achieving the goals they set with the Coach, but that results are not guaranteed. Where the work involves career or business matters, the Client understands that no promises are made regarding specific outcomes, including (but not limited to) promotion, pay, job offers, performance ratings, team performance, career progression, increased clientele, profitability, or business success.
 
 The Client understands that the Coach will treat their information as confidential, subject to the exceptions set out in this agreement, and that the use of technology (including email, text, phone, and video conferencing) carries inherent risks to confidentiality which the Client accepts.
 
@@ -60,7 +60,7 @@ Coaching may explore different areas of the Client's life, including work, finan
 ### Responsibilities
 The Client is responsible for their own physical, mental, and emotional wellbeing, as well as for all decisions, choices, actions, and results. The Coach is not, and will not be, liable for any actions, inaction, or outcomes arising from the coaching relationship.
 
-All decisions made by the Client during or after the coaching relationship are the Client's own. Questions, observations, and reflections offered by the Coach are coaching tools, not instructions, recommendations, or professional advice. The Client is solely responsible for evaluating any input from the Coach and for any action taken as a result.
+All decisions made by the Client during or after the coaching relationship are the Client's own. Questions, observations, and reflections offered by the Coach are coaching tools, not instructions or professional advice. Where the Coach shares her own experience, or says what she would do in the Client's position, this is one perspective for the Client to weigh, not an instruction or professional advice. The Client is solely responsible for evaluating any input from the Coach and for any action taken as a result.
 
 The Client understands that coaching is not therapy and does not substitute for counselling, medical, legal, financial, or other professional advice. Where such expertise is required, the Client will seek independent professional guidance.
 
