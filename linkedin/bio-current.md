@@ -21,7 +21,7 @@ Expect genuine kindness, challenging questions, real-world experience, a splash 
 
 I'm neurodivergent, queer and disabled, and I've often been the only person in the room who looked like me.
 
-I also created the management course I wish I'd had on day one: "Holy Sh*t, I'm a Manager!". It's the culmination of hundreds of hours spent with coachees and line reports navigating a difficult as hell, ambiguous job.
+I also created the management course I wish I'd had on day one: "Holy Sh*t, I'm a Manager!". It's everything I've learned from years of coaching and managing people through a difficult as hell, ambiguous job.
 
 Got a people problem at work? Send me a message.
 🤙 https://outragedracooncoaching.com/
