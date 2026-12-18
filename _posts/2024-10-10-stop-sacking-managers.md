@@ -11,7 +11,7 @@ Can we please stop sacking engineering managers and replacing them with software
 ❌ The problem isn’t that managers aren’t useful.  
 🤦‍♀️ The problem is that most managers are bad at their jobs.  
 
-Here’s how it happens: talented engineers get promoted into management roles because of their coding skills. Suddenly, they’re expected to manage teams without proper training or support (seriously, 82% of managers in the UK receive no training according to a recent study).
+Here’s how it happens: talented engineers get promoted into management roles because of their coding skills. Suddenly, they’re expected to manage teams without proper training or support (seriously, 82% of people entering management in the UK receive no formal management training, according to a recent study).
 
 These new 'managers' fall back on what they know - coding - because their bosses most likely never learned how to be effective managers either. So, no new expectations are set, and they are never supported to learn the new skillset required to be an excellent manager.
 
