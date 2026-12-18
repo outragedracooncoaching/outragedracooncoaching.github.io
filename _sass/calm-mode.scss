@@ -104,6 +104,8 @@ $calm-measure: 42rem;
     // markup marks as decorative.
     & *::before, & *::after { display: none !important; }
     & [aria-hidden="true"] { display: none !important; }
+    // the Sort-It price ladder arrows are content, not decoration
+    & .cp-ticket__arrow[aria-hidden="true"] { display: inline !important; }
     & *::first-letter {
       initial-letter: normal !important;
       -webkit-initial-letter: normal !important;
